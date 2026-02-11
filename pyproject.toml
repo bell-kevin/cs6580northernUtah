@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "northern-utah-housing-labor-index"
+version = "0.1.0"
+description = "End-to-end Northern Utah data science capstone project using open datasets"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2,<3",
+  "numpy>=1.26,<3",
+  "scikit-learn>=1.5,<2",
+  "matplotlib>=3.9,<4",
+  "sqlalchemy>=2.0,<3",
+  "psycopg2-binary>=2.9,<3",
+  "requests>=2.32,<3"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
