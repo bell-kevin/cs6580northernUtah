@@ -2,7 +2,7 @@
 
 ## Team
 - **Team Name:** Wasatch Data Builders
-- **Team Member:** Kevin Bell (solo project implementation)
+- **Team Member:** Kevin Bell (solo project)
 - **Role Mix:** Data Engineer, Modeling Lead, Project Manager, Documentation Lead
 
 ## High-Level Overview
