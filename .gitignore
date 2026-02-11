@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/OS
+.DS_Store
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+Keys.json
+
+# Ignore local data by default
+# (Small curated sample files are explicitly added in this repo.)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Allow curated project datasets and outputs
+!data/raw/hpi_ogden_clearfield.csv
+!data/raw/employed_ogden_clearfield.csv
+!data/raw/unemployed_ogden_clearfield.csv
+!data/interim/labor_quarterly.csv
+!data/processed/northern_utah_housing_labor.csv
+!data/processed/hpi_predictions.csv
